@@ -539,6 +539,12 @@ body.wtc-active .principal-card::after { background: radial-gradient(circle 190p
 .pm-foot-text strong { color: var(--navy-dark); }
 .pm-inquire { background: var(--red); color: white; border: none; border-radius: 100px; padding: 11px 24px; font-family: var(--ff-heading); font-weight: 700; font-size: 13px; letter-spacing: 0.03em; cursor: pointer; box-shadow: 0 8px 20px hsla(0,90%,45%,0.3); transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.3s ease; }
 .pm-inquire:hover { transform: translateY(-2px); box-shadow: 0 12px 26px hsla(0,90%,45%,0.4); }
+.pm-foot-btns { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.pm-dl { background: white; color: var(--navy-dark); border: 2px solid var(--navy-dark); border-radius: 100px; padding: 9px 22px; font-family: var(--ff-heading); font-weight: 700; font-size: 13px; letter-spacing: 0.03em; cursor: pointer; transition: transform 0.2s ease, background 0.3s ease, color 0.3s ease; }
+.pm-dl:hover { background: var(--navy-dark); color: white; transform: translateY(-2px); }
+.pm-dl:disabled { opacity: 0.6; cursor: wait; transform: none; }
+body.wtc-active .pm-dl { color: var(--wtc-blue); border-color: var(--wtc-blue); }
+body.wtc-active .pm-dl:hover { background: var(--wtc-blue); color: white; }
 body.wtc-active .pm-inquire { background: var(--wtc-blue); box-shadow: 0 8px 20px hsla(206,85%,40%,0.35); }
 .form-flash { border-radius: 14px; animation: formFlash 1.8s ease; }
 @keyframes formFlash { 0% { box-shadow: 0 0 0 0 hsla(0,90%,55%,0.55); } 100% { box-shadow: 0 0 0 22px hsla(0,90%,55%,0); } }
@@ -1650,7 +1656,7 @@ body.wtc-active .nav-brand-text .name, body.wtc-active .nav-brand-text .sub { co
         <div class="contact-detail"><div class="cd-icon">📞</div><div class="cd-info"><div class="cd-label">Phone / Mobile</div><div class="cd-value">0917 891 3124<br>(632) 8 825-3928 / 8 241-3689</div></div></div>
         <div class="contact-detail"><div class="cd-icon">📠</div><div class="cd-info"><div class="cd-label">Fax</div><div class="cd-value">(632) 8 825-2155</div></div></div>
         <div class="contact-detail"><div class="cd-icon">✉️</div><div class="cd-info"><div class="cd-label">Email</div><div class="cd-value"><a href="mailto:WorthR@worthrand.com">WorthR@worthrand.com</a></div></div></div>
-        <div class="contact-detail"><div class="cd-icon">🕗</div><div class="cd-info"><div class="cd-label">Business Hours</div><div class="cd-value">Mon–Fri: 8:30 AM – 5:30 PM</div></div></div>
+        <div class="contact-detail"><div class="cd-icon">🕗</div><div class="cd-info"><div class="cd-label">Business Hours</div><div class="cd-value">Mon–Fri: 8:30 AM – 5:30 PM<br>Saturday: 8:00 AM – 12:00 NN</div></div></div>
       </div>
       <div class="contact-form">
         <div class="form-title">Send us a Message — WPC</div>
@@ -2207,11 +2213,10 @@ body.wtc-active .nav-brand-text .name, body.wtc-active .nav-brand-text .sub { co
       <div class="contact-info">
         <div class="contact-info-title">We'd love to hear from you</div>
         <p class="contact-info-sub">Whether you need industrial equipment, engineering services, or technical consultation — reach out and we'll get back to you promptly.</p>
-        <div class="contact-detail"><div class="cd-icon">📍</div><div class="cd-info"><div class="cd-label">Office Address</div><div class="cd-value">Room 304, 3rd Floor Doña Eusebia Rodriguez Bldg.,<br>0611 Quirino Ave., San Dionisio,<br>Parañaque City, 1700 Metro Manila</div></div></div>
+        <div class="contact-detail"><div class="cd-icon">📍</div><div class="cd-info"><div class="cd-label">Office Address</div><div class="cd-value">Room 403, 4th Floor Doña Eusebia Rodriguez Bldg.,<br>0611 Quirino Ave., San Dionisio,<br>Parañaque City, 1700 Metro Manila</div></div></div>
         <div class="contact-detail"><div class="cd-icon">📞</div><div class="cd-info"><div class="cd-label">Phone / Mobile</div><div class="cd-value">0917 891 3124<br>(632) 8 825-3928 / 8 241-3689</div></div></div>
         <div class="contact-detail"><div class="cd-icon">📠</div><div class="cd-info"><div class="cd-label">Fax</div><div class="cd-value">(632) 8 825-2155</div></div></div>
-        <div class="contact-detail"><div class="cd-icon">✉️</div><div class="cd-info"><div class="cd-label">Email</div><div class="cd-value"><a href="mailto:WorthR@worthrand.com">WorthR@worthrand.com</a></div></div></div>
-        <div class="contact-detail"><div class="cd-icon">🕗</div><div class="cd-info"><div class="cd-label">Business Hours</div><div class="cd-value">Mon–Fri: 8:30 AM – 5:30 PM</div></div></div>
+        <div class="contact-detail"><div class="cd-icon">🕗</div><div class="cd-info"><div class="cd-label">Business Hours</div><div class="cd-value">Mon–Fri: 8:30 AM – 5:30 PM<br>Saturday: 8:00 AM – 12:00 NN</div></div></div>
       </div>
       <div class="contact-form">
         <div class="form-title">Send us a Message — WTC</div>
@@ -2282,7 +2287,10 @@ body.wtc-active .nav-brand-text .name, body.wtc-active .nav-brand-text .sub { co
     <div class="principal-modal-body" id="principalModalBody"></div>
     <div class="principal-modal-foot">
       <div class="pm-foot-text">Interested in <strong id="principalFootName"></strong>?</div>
-      <button type="button" class="pm-inquire" id="principalInquireBtn" onclick="inquireFromGallery()">Inquire about this &rarr;</button>
+      <div class="pm-foot-btns">
+        <button type="button" class="pm-dl" id="principalPdfBtn" onclick="downloadGalleryPdf()">Download PDF</button>
+        <button type="button" class="pm-inquire" id="principalInquireBtn" onclick="inquireFromGallery()">Inquire about this &rarr;</button>
+      </div>
     </div>
   </div>
 </div>
@@ -2298,6 +2306,53 @@ const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbznzt6LKktB3JUuuYCUq
 
 // COMPANY TOGGLE
 // PRINCIPAL / PRODUCT GALLERY MODAL
+// ===== DOWNLOAD GALLERY AS PDF (A4, one sheet per page; library loads only when clicked) =====
+let _jsPdfPromise = null;
+function loadJsPdf() {
+  if (window.jspdf) return Promise.resolve();
+  if (_jsPdfPromise) return _jsPdfPromise;
+  _jsPdfPromise = new Promise((resolve, reject) => {
+    const s = document.createElement('script');
+    s.src = './assets/jspdf.umd.min.js';
+    s.onload = resolve;
+    s.onerror = () => { _jsPdfPromise = null; reject(new Error('jsPDF failed to load')); };
+    document.head.appendChild(s);
+  });
+  return _jsPdfPromise;
+}
+async function downloadGalleryPdf() {
+  const btn = document.getElementById('principalPdfBtn');
+  if (!btn || btn.disabled) return;
+  const label = btn.textContent;
+  btn.disabled = true;
+  btn.textContent = 'Preparing PDF…';
+  try {
+    await loadJsPdf();
+    const imgs = Array.from(document.querySelectorAll('#principalModalBody img'));
+    await Promise.all(imgs.map(i => i.complete ? null : new Promise(r => { i.onload = i.onerror = r; })));
+    const good = imgs.filter(i => i.naturalWidth > 0);
+    if (!good.length) throw new Error('No sheets to export');
+    const { jsPDF } = window.jspdf;
+    const doc = new jsPDF({ unit: 'mm', format: 'a4', orientation: 'portrait', compress: true });
+    const PW = 210, PH = 297;
+    good.forEach((img, idx) => {
+      if (idx > 0) doc.addPage('a4', 'portrait');
+      const ratio = img.naturalWidth / img.naturalHeight;
+      let w = PW, h = PW / ratio;
+      if (h > PH) { h = PH; w = PH * ratio; }
+      doc.addImage(img, 'JPEG', (PW - w) / 2, (PH - h) / 2, w, h, undefined, 'FAST');
+    });
+    const title = (document.getElementById('principalModalTitle').textContent || 'Product');
+    const name = title.replace(/[^A-Za-z0-9 -]+/g, ' ').trim().replace(/ +/g, '-') || 'Product';
+    doc.save(name + '.pdf');
+  } catch (e) {
+    console.error(e);
+    alert('Sorry, the PDF could not be created. Please try again, or use "Inquire about this" and we will send you the datasheet.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = label;
+  }
+}
 function openPrincipalGallery(key, count, title, folder) {
   folder = folder || 'principals';
   const modal = document.getElementById('principalModal');
