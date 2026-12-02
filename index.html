@@ -179,7 +179,7 @@ body.wtc-active .nav-links a.active { color: #5ab0f0; }
 .nav-cta { background: var(--red) !important; color: white !important; padding: 9px 20px !important; border-radius: 6px !important; }
 .nav-cta:hover { background: var(--red-dark) !important; }
 
-.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 5px; }
+.hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 12px 10px; margin-right: -10px; -webkit-tap-highlight-color: transparent; }
 .hamburger span { width: 24px; height: 2px; background: white; border-radius: 2px; transition: 0.3s ease; }
 
 /* ===== SECTIONS ===== */
@@ -2598,13 +2598,7 @@ window.addEventListener('scroll', () => {
   navLinks.forEach(link => { link.classList.remove('active'); if (link.getAttribute('href') === '#' + current) link.classList.add('active'); });
 });
 
-// HAMBURGER
-document.getElementById('hamburger').addEventListener('click', () => {
-  document.getElementById('mobileMenu').classList.toggle('open');
-});
-document.getElementById('mobileMenu').querySelectorAll('a').forEach(link => {
-  link.addEventListener('click', () => document.getElementById('mobileMenu').classList.remove('open'));
-});
+// HAMBURGER: handled in assets/script.js (a second copy here made the menu open and close at once)
 
 // SCROLL ANIMATIONS
 const observer = new IntersectionObserver((entries) => {
