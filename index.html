@@ -2199,6 +2199,46 @@ body.wtc-active .nav-brand-text .name, body.wtc-active .nav-brand-text .sub { co
         <div class="principal-name">Kolink Valves &amp; Pipe Fittings</div>
         <ul class="principal-products"><li>Gate, Ball, Butterfly &amp; Check Valves</li><li>Globe &amp; Plug Valves</li></ul>
       </div>
+      <div class="principal-card fade-in" onclick="openPrincipalGallery('hydraulics',1,'TPE Hydraulics','tpe')" style="cursor:pointer;">
+        <div class="principal-country">🇻🇳 Vietnam</div>
+        <div class="principal-name">TPE Hydraulics</div>
+        <ul class="principal-products"><li>Hydraulic pumps, motors &amp; valves</li><li>Hydraulic components &amp; systems</li></ul>
+      </div>
+      <div class="principal-card fade-in" onclick="openPrincipalGallery('hydraulic-pump',1,'TPE Hydraulic Pumps','tpe')" style="cursor:pointer;">
+        <div class="principal-country">🇻🇳 Vietnam</div>
+        <div class="principal-name">TPE Hydraulic Pumps</div>
+        <ul class="principal-products"><li>Axial piston pumps</li><li>Gear pumps</li></ul>
+      </div>
+      <div class="principal-card fade-in" onclick="openPrincipalGallery('hydraulic-motors',1,'TPE Hydraulic Motors','tpe')" style="cursor:pointer;">
+        <div class="principal-country">🇻🇳 Vietnam</div>
+        <div class="principal-name">TPE Hydraulic Motors</div>
+        <ul class="principal-products"><li>Orbital motors</li><li>Axial piston motors</li></ul>
+      </div>
+      <div class="principal-card fade-in" onclick="openPrincipalGallery('hydraulic-valves',1,'TPE Hydraulic Valves','tpe')" style="cursor:pointer;">
+        <div class="principal-country">🇻🇳 Vietnam</div>
+        <div class="principal-name">TPE Hydraulic Valves</div>
+        <ul class="principal-products"><li>Directional control valves</li><li>Flow control valves</li></ul>
+      </div>
+      <div class="principal-card fade-in" onclick="openPrincipalGallery('hydraulic-cylinder',1,'TPE Hydraulic Cylinders','tpe')" style="cursor:pointer;">
+        <div class="principal-country">🇻🇳 Vietnam</div>
+        <div class="principal-name">TPE Hydraulic Cylinders</div>
+        <ul class="principal-products"><li>Hydraulic positioning cylinders</li></ul>
+      </div>
+      <div class="principal-card fade-in" onclick="openPrincipalGallery('flow-meter',1,'TPE Hydraulic Flow Meters','tpe')" style="cursor:pointer;">
+        <div class="principal-country">🇻🇳 Vietnam</div>
+        <div class="principal-name">TPE Hydraulic Flow Meters</div>
+        <ul class="principal-products"><li>Hydraulic flow meters</li><li>Handheld measuring &amp; testing equipment</li></ul>
+      </div>
+      <div class="principal-card fade-in" onclick="openPrincipalGallery('particle-counter',1,'TPE Hydraulic Particle Counters','tpe')" style="cursor:pointer;">
+        <div class="principal-country">🇻🇳 Vietnam</div>
+        <div class="principal-name">TPE Hydraulic Particle Counters</div>
+        <ul class="principal-products"><li>Oil cleanliness particle counters</li><li>Portable &amp; inline contamination monitors</li></ul>
+      </div>
+      <div class="principal-card fade-in" onclick="openPrincipalGallery('stainless-fittings',1,'TPE Stainless Steel Fittings','tpe')" style="cursor:pointer;">
+        <div class="principal-country">🇻🇳 Vietnam</div>
+        <div class="principal-name">TPE Stainless Steel Fittings</div>
+        <ul class="principal-products"><li>Stainless steel ball valves</li><li>Quick couplings &amp; fittings</li></ul>
+      </div>
       </div>
   </div>
 </section>
@@ -2309,6 +2349,7 @@ body.wtc-active .nav-brand-text .name, body.wtc-active .nav-brand-text .sub { co
               <option>Salvatore Robuschi — Centrifugal &amp; Vacuum Pumps</option>
               <option>Truwater — Cooling Towers</option>
               <option>Sunrui — Electrochlorination Systems</option>
+              <option>TPE — Hydraulic Equipment</option>
               <option>Industrial Valves</option>
               <option>General Inquiry</option>
             </select>
@@ -2469,7 +2510,7 @@ function pickSubject(select, title, company, forced) {
     if (t.includes('seal')) want = 'Spare Parts';
     else if (t) want = title;
   } else if (!want) {
-    const map = [['voith', 'Voith'], ['milton', 'Milton Roy'], ['circor', 'CIRCOR'], ['robuschi', 'Salvatore Robuschi'], ['truwater', 'Truwater'], ['sunrui', 'Sunrui'], ['kojo', 'Industrial Valves'], ['kolink', 'Industrial Valves']];
+    const map = [['voith', 'Voith'], ['milton', 'Milton Roy'], ['circor', 'CIRCOR'], ['robuschi', 'Salvatore Robuschi'], ['truwater', 'Truwater'], ['sunrui', 'Sunrui'], ['kojo', 'Industrial Valves'], ['kolink', 'Industrial Valves'], ['tpe ', 'TPE']];
     const hit = map.find(m => t.includes(m[0]));
     if (hit) want = hit[1];
   }
